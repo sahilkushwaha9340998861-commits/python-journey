@@ -1,0 +1,11 @@
+employee = {
+    "name": "Sahil",
+    "department": "ECE",
+    "age": 20,
+    "salary": 25000
+}
+
+print("Name:", employee["name"])
+print("Department:", employee["department"])
+print("Age:", employee["age"])
+print("Salary:", employee["salary"])
